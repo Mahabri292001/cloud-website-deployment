@@ -1,7 +1,11 @@
 
 # Enterprise Cloud Portfolio
 
-A responsive technology portfolio website showcasing cloud computing, web development and artificial intelligence projects.
+A responsive enterprise-style technology portfolio website showcasing cloud computing, web development, and artificial intelligence projects.
+
+## Live Website
+
+[View Live Portfolio](https://mahabri292001.github.io/cloud-website-deployment/)
 
 ## Features
 
@@ -19,8 +23,9 @@ A responsive technology portfolio website showcasing cloud computing, web develo
 - JavaScript
 - Git
 - GitHub
+- GitHub Pages
 
-## Planned Projects
+## Portfolio Projects
 
 1. Cloud Website Deployment
 2. Cloud Monitoring Dashboard
@@ -28,10 +33,16 @@ A responsive technology portfolio website showcasing cloud computing, web develo
 4. AI Document Assistant
 5. AI Chatbot on Cloud
 
+## Deployment
+
+The portfolio frontend is deployed using GitHub Pages.
+
 ## Project Status
 
-Portfolio frontend development completed.
-Cloud deployment and additional projects are planned.
+- Portfolio frontend: Completed
+- GitHub repository: Published
+- GitHub Pages deployment: Live
+- Additional cloud and AI projects: Planned
 
 ## Author
 
